@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Fondo oscuro con bordes redondeados -->
+  <rect width="32" height="32" rx="7" fill="#0f172a"/>
+  <!-- Gota de combustible (forma teardrop) -->
+  <path d="M16 4C15.6 4.6 13.5 7.8 11.5 11.2C9.4 14.8 8 18 8 20.5C8 25.2 11.6 29 16 29C20.4 29 24 25.2 24 20.5C24 18 22.6 14.8 20.5 11.2C18.5 7.8 16.4 4.6 16 4Z" fill="#60b22e"/>
+  <!-- Reflejo interno para dar profundidad -->
+  <ellipse cx="13" cy="20" rx="2" ry="3.5" fill="white" opacity="0.15" transform="rotate(-15 13 20)"/>
+</svg>
